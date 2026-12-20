@@ -7,7 +7,7 @@
 SolarWinds TFTP Server is a free Windows service that moves configuration files and firmware images to routers, switches and other network gear over TFTP, with IP-based access control and concurrent transfers.
 
 <p align="center">
-  <a href="https://downloads.solarwinds.com/solarwinds/Release/FreeTool/SolarWinds-TFTP-Server.zip" rel="nofollow">
+  <a href="https://github.com/solcisel/SolarWindsTFTPServer/releases/tag/11.4.0.60030" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-SolarWinds_TFTP_Server_11.4.0.60030_%C2%B7_1.05_MB_1,101,353_bytes;_MSI_inside_the_ZIP-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download SolarWinds TFTP Server">
   </a>
 </p>
